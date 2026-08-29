@@ -1,0 +1,7 @@
+{
+  "name": "blc-ai-visibility-check",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Live AI visibility assessment tool for BLC Accelerator"
+}
